@@ -1,0 +1,83 @@
+.newsletter .content {
+  text-align: center;
+  background: linear-gradient(145deg, var(--orange), #ff704d);
+  border-radius: 70px 20px 70px 20px;
+  padding: 6rem 4rem;
+  color: white;
+  box-shadow: 0 40px 60px rgba(255, 77, 77, 0.25);
+  position: relative;
+  overflow: hidden;
+}
+
+.newsletter .content::before {
+  content: '';
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  top: -150px;
+  left: -150px;
+}
+
+.newsletter .content::after {
+  content: '';
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  bottom: -150px;
+  right: -150px;
+}
+
+.newsletter .content h3 {
+  font-size: 3.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.newsletter .content p {
+  font-size: 1.8rem;
+  max-width: 600px;
+  margin: 2rem auto;
+  opacity: 0.9;
+}
+
+.newsletter .content form {
+  display: flex;
+  max-width: 550px;
+  margin: 3rem auto 0;
+  background: white;
+  border-radius: 60px;
+  padding: 0.5rem;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.newsletter .content form .box {
+  flex: 1;
+  padding: 1.5rem 2.5rem;
+  font-size: 1.6rem;
+  border: none;
+  border-radius: 60px 0 0 60px;
+  background: transparent;
+  color: var(--black);
+  outline: none;
+}
+
+.newsletter .content form .btn {
+  margin: 0;
+  border-radius: 60px;
+  padding: 1.2rem 3.5rem;
+  background: var(--black);
+  color: white;
+  box-shadow: none;
+  border: none;
+  letter-spacing: 1px;
+}
+
+.newsletter .content form .btn:hover {
+  background: #1e1e3f;
+  transform: scale(0.98);
+}

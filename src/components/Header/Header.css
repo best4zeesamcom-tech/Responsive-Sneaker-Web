@@ -1,0 +1,132 @@
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.03);
+  padding: 1.8rem 9%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+header .logo {
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--black);
+  letter-spacing: -0.5px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+header .logo svg {
+  color: var(--orange);
+  filter: drop-shadow(0 0 10px rgba(255, 77, 77, 0.5));
+}
+
+header .navbar a {
+  font-size: 1.7rem;
+  color: var(--black);
+  margin: 0 1.8rem;
+  font-weight: 500;
+  position: relative;
+}
+
+header .navbar a::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--orange), #ffb347);
+  border-radius: 3px;
+  transition: 0.3s;
+}
+
+header .navbar a:hover::after {
+  width: 80%;
+}
+
+header .icons {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+header .icons a {
+  font-size: 2.2rem;
+  color: var(--black);
+  transition: 0.2s;
+  display: inline-flex;
+  align-items: center;
+}
+
+header .icons a:hover {
+  color: var(--orange);
+  transform: scale(1.15);
+  filter: drop-shadow(0 0 15px rgba(255, 77, 77, 0.5));
+}
+
+.menu-bar {
+  font-size: 2.8rem;
+  padding: 0.5rem 1.5rem;
+  border: 1.5px solid var(--black);
+  color: var(--black);
+  border-radius: 8px;
+  cursor: pointer;
+  display: none;
+  transition: 0.2s;
+}
+
+.menu-bar:hover {
+  background: var(--orange);
+  color: white;
+  border-color: var(--orange);
+}
+
+@media (max-width: 991px) {
+  header {
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .menu-bar {
+    display: block;
+  }
+
+  header .navbar {
+    position: absolute;
+    top: 100%;
+    left: -120%;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(20px);
+    padding: 2rem;
+    box-shadow: 0 20px 30px rgba(0, 0, 0, 0.05);
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+  }
+
+  header .navbar.active {
+    left: 0;
+  }
+
+  header .navbar a {
+    display: block;
+    font-size: 2.2rem;
+    padding: 1.8rem;
+    margin: 1rem;
+    background: white;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.02);
+  }
+}

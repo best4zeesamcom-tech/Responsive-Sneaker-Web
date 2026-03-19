@@ -1,0 +1,106 @@
+.featured .row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 50px;
+  padding: 4rem;
+  margin: 2rem 0;
+  box-shadow: 0 30px 40px rgba(0, 0, 0, 0.02);
+  transition: 0.4s;
+}
+
+.featured .row:hover {
+  box-shadow: 0 35px 55px rgba(255, 77, 77, 0.12);
+  border-color: rgba(255, 77, 77, 0.3);
+  background: white;
+}
+
+.featured .row .image-container {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  flex: 1 1 40rem;
+}
+
+.featured .row .image-container .small-image {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 20%;
+}
+
+.featured .row .image-container .small-image img {
+  width: 100%;
+  border-radius: 20px;
+  border: 2px solid transparent;
+  padding: 0.5rem;
+  background: white;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.03);
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.featured .row .image-container .small-image img:hover,
+.featured .row .image-container .small-image img.active {
+  border-color: var(--orange);
+  transform: scale(1.1);
+  box-shadow: 0 10px 25px rgba(255, 77, 77, 0.2);
+}
+
+.featured .row .image-container .big-image {
+  width: 80%;
+  padding: 1rem;
+}
+
+.featured .row .image-container .big-image img {
+  width: 100%;
+  filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.06));
+  transition: 0.4s;
+}
+
+.featured .row .image-container .big-image img:hover {
+  transform: scale(1.02) rotate(1deg);
+}
+
+.featured .row .content {
+  flex: 1 1 35rem;
+}
+
+.featured .row .content h3 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--black);
+}
+
+.featured .row .content .stars {
+  display: flex;
+  gap: 0.3rem;
+  margin: 1.5rem 0.3rem 1rem 0;
+}
+
+.featured .row .content .stars svg {
+  font-size: 1.8rem;
+  color: #ffc107;
+}
+
+.featured .row .content p {
+  font-size: 1.6rem;
+  color: #5a5a6e;
+  padding: 1rem 0;
+}
+
+.featured .row .content .price {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: var(--orange);
+}
+
+.featured .row .content .price span {
+  font-size: 1.8rem;
+  color: #aaa;
+  text-decoration: line-through;
+  margin-left: 1rem;
+}
