@@ -18,19 +18,19 @@ const Header = () => {
       <div className="menu-bar" onClick={toggleMenu}>
         {isMenuOpen ? <FaTimes /> : <FaBars />}
       </div>
-      <a href="" className="logo" onClick={closeMenu}>
+      <a href="/" className="logo" onClick={closeMenu}>
         <FaCrown /> nike
       </a>
       <nav className={`navbar ${isMenuOpen ? 'active' : ''}`}>
-        <a href="" onClick={closeMenu}>home</a>
-        <a href="" onClick={closeMenu}>products</a>
-        <a href="" onClick={closeMenu}>featured</a>
-        <a href="" onClick={closeMenu}>review</a>
+        <a href="/" onClick={closeMenu}>home</a>
+        <a href="/" onClick={closeMenu}>products</a>
+        <a href="/" onClick={closeMenu}>featured</a>
+        <a href="/" onClick={closeMenu}>review</a>
       </nav>
       <div className="icons">
-        <a href="" className="heart-icon"><FaHeart /></a>
-        <a href="" className="cart-icon"><FaShoppingCart /></a>
-        <a href="" className="user-icon"><FaUser /></a>
+        <a href="/" className="heart-icon"><FaHeart /></a>
+        <a href="/" className="cart-icon"><FaShoppingCart /></a>
+        <a href="/" className="user-icon"><FaUser /></a>
       </div>
     </header>
   );
