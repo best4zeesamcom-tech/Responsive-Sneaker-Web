@@ -109,7 +109,7 @@ const Featured = () => {
             <div className="price">
               ${product.price} <span>${product.oldPrice}</span>
             </div>
-            <a href="#" className="btn">add to cart</a>
+            <a href="" className="btn">add to cart</a>
           </div>
         </div>
       ))}
