@@ -82,9 +82,9 @@ const Products = () => {
         {products.map((product) => (
           <div key={product.id} className="box animate-on-scroll">
             <div className="icons">
-              <a href="#"><FaHeart /></a>
-              <a href="#"><FaShare /></a>
-              <a href="#"><FaEye /></a>
+              <a href=""><FaHeart /></a>
+              <a href=""><FaShare /></a>
+              <a href=""><FaEye /></a>
             </div>
             <img src={product.img} alt={product.name} />
             <div className="content">
@@ -95,7 +95,7 @@ const Products = () => {
               <div className="stars">
                 {renderStars(product.rating)}
               </div>
-              <a href="#" className="btn">add to cart</a>
+              <a href="" className="btn">add to cart</a>
             </div>
           </div>
         ))}
