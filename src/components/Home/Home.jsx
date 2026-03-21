@@ -63,7 +63,7 @@ const Home = () => {
               <span>{slide.span}</span>
               <h3>{slide.title}</h3>
               <p>{slide.description}</p>
-              <a href="#" className="btn">shop now</a>
+              <a href="" className="btn">shop now</a>
             </div>
             <div className="image">
               <img src={slide.shoeImg} className="shoe" alt={slide.title} />
